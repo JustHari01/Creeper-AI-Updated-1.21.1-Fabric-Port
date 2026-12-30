@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "creeperaiupdated",
+  "version": "${version}",
+  "name": "Creeper AI Updated (UNOFFICIAL)",
+  "description": "Creepers can breach walls, leap at targets and spawn charged. Unofficial Fabric adaptation.",
+  "authors": [
+    "SrGnis"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Creeper-AI-Updated-1.21.1-Fabric-Port",
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/creeper-ai-updated"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.srgnis.creeperaiupdated.CreeperAIUpdated"
+    ]
+  },
+  "mixins": [
+    "creeperaiupdated.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21"
+  }
+}
